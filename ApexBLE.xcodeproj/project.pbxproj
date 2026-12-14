@@ -1,0 +1,721 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* ApexBLEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* ApexBLEApp.swift */; };
+		A10000020000000000000001 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000020000000000000001 /* AppState.swift */; };
+		A10000030000000000000001 /* PeripheralEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000030000000000000001 /* PeripheralEntity.swift */; };
+		A10000040000000000000001 /* CharacteristicValueHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000040000000000000001 /* CharacteristicValueHistory.swift */; };
+		A10000050000000000000001 /* SessionLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000050000000000000001 /* SessionLog.swift */; };
+		A10000060000000000000001 /* SwiftDataContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000060000000000000001 /* SwiftDataContainer.swift */; };
+		A10000070000000000000001 /* AvionicsColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000070000000000000001 /* AvionicsColors.swift */; };
+		A10000080000000000000001 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000080000000000000001 /* Typography.swift */; };
+		A10000090000000000000001 /* PrecisionGauges.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000090000000000000001 /* PrecisionGauges.swift */; };
+		A100000A0000000000000001 /* SignalBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000A0000000000000001 /* SignalBannerView.swift */; };
+		A100000B0000000000000001 /* BLEActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000B0000000000000001 /* BLEActivityAttributes.swift */; };
+		A100000C0000000000000001 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000C0000000000000001 /* LiveActivityManager.swift */; };
+		A100000D0000000000000001 /* RealtimeTelemetryChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000D0000000000000001 /* RealtimeTelemetryChart.swift */; };
+		A100000E0000000000000001 /* TelemetryPipelineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000E0000000000000001 /* TelemetryPipelineViewModel.swift */; };
+		A100000F0000000000000001 /* TelemetryDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000F0000000000000001 /* TelemetryDashboardView.swift */; };
+		A10000100000000000000001 /* ScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000100000000000000001 /* ScannerViewModel.swift */; };
+		A10000110000000000000001 /* ScannerCockpitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000110000000000000001 /* ScannerCockpitView.swift */; };
+		A10000120000000000000001 /* HexStreamViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000120000000000000001 /* HexStreamViewModel.swift */; };
+		A10000130000000000000001 /* HexStreamView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000130000000000000001 /* HexStreamView.swift */; };
+		A10000140000000000000001 /* CharacteristicRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000140000000000000001 /* CharacteristicRowView.swift */; };
+		A10000150000000000000001 /* GATTTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000150000000000000001 /* GATTTreeView.swift */; };
+		A10000160000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000160000000000000001 /* Assets.xcassets */; };
+		A10000170000000000000001 /* ApexBLECore in Frameworks */ = {isa = PBXBuildFile; productRef = E10000010000000000000001 /* ApexBLECore */; };
+		A10000180000000000000001 /* ApexBLEWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = P10000020000000000000001 /* ApexBLEWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A20000010000000000000001 /* BLELiveActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000010000000000000001 /* BLELiveActivityWidget.swift */; };
+		A20000020000000000000001 /* BLEActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000B0000000000000001 /* BLEActivityAttributes.swift */; };
+		A30000010000000000000001 /* BinaryByteReaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000010000000000000001 /* BinaryByteReaderTests.swift */; };
+		A30000020000000000000001 /* CRC16Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000020000000000000001 /* CRC16Tests.swift */; };
+		A30000030000000000000001 /* CircularBufferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000030000000000000001 /* CircularBufferTests.swift */; };
+		A30000040000000000000001 /* TelemetryPacketAndPCAPTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000040000000000000001 /* TelemetryPacketAndPCAPTests.swift */; };
+		A30000050000000000000001 /* BLESimulatorAndActorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000050000000000000001 /* BLESimulatorAndActorTests.swift */; };
+		A30000060000000000000001 /* ApexBLECore in Frameworks */ = {isa = PBXBuildFile; productRef = E10000020000000000000001 /* ApexBLECore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T10000020000000000000001;
+			remoteInfo = ApexBLEWidgets;
+		};
+		C10000020000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T10000010000000000000001;
+			remoteInfo = ApexBLE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CP0000010000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000180000000000000001 /* ApexBLEWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B10000010000000000000001 /* ApexBLEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApexBLEApp.swift; sourceTree = "<group>"; };
+		B10000020000000000000001 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B10000030000000000000001 /* PeripheralEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeripheralEntity.swift; sourceTree = "<group>"; };
+		B10000040000000000000001 /* CharacteristicValueHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacteristicValueHistory.swift; sourceTree = "<group>"; };
+		B10000050000000000000001 /* SessionLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLog.swift; sourceTree = "<group>"; };
+		B10000060000000000000001 /* SwiftDataContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataContainer.swift; sourceTree = "<group>"; };
+		B10000070000000000000001 /* AvionicsColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvionicsColors.swift; sourceTree = "<group>"; };
+		B10000080000000000000001 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		B10000090000000000000001 /* PrecisionGauges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrecisionGauges.swift; sourceTree = "<group>"; };
+		B100000A0000000000000001 /* SignalBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalBannerView.swift; sourceTree = "<group>"; };
+		B100000B0000000000000001 /* BLEActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEActivityAttributes.swift; sourceTree = "<group>"; };
+		B100000C0000000000000001 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		B100000D0000000000000001 /* RealtimeTelemetryChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeTelemetryChart.swift; sourceTree = "<group>"; };
+		B100000E0000000000000001 /* TelemetryPipelineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryPipelineViewModel.swift; sourceTree = "<group>"; };
+		B100000F0000000000000001 /* TelemetryDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryDashboardView.swift; sourceTree = "<group>"; };
+		B10000100000000000000001 /* ScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerViewModel.swift; sourceTree = "<group>"; };
+		B10000110000000000000001 /* ScannerCockpitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerCockpitView.swift; sourceTree = "<group>"; };
+		B10000120000000000000001 /* HexStreamViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HexStreamViewModel.swift; sourceTree = "<group>"; };
+		B10000130000000000000001 /* HexStreamView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HexStreamView.swift; sourceTree = "<group>"; };
+		B10000140000000000000001 /* CharacteristicRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacteristicRowView.swift; sourceTree = "<group>"; };
+		B10000150000000000000001 /* GATTTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GATTTreeView.swift; sourceTree = "<group>"; };
+		B10000160000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000170000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B20000010000000000000001 /* BLELiveActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLELiveActivityWidget.swift; sourceTree = "<group>"; };
+		B20000020000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B30000010000000000000001 /* BinaryByteReaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinaryByteReaderTests.swift; sourceTree = "<group>"; };
+		B30000020000000000000001 /* CRC16Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CRC16Tests.swift; sourceTree = "<group>"; };
+		B30000030000000000000001 /* CircularBufferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularBufferTests.swift; sourceTree = "<group>"; };
+		B30000040000000000000001 /* TelemetryPacketAndPCAPTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryPacketAndPCAPTests.swift; sourceTree = "<group>"; };
+		B30000050000000000000001 /* BLESimulatorAndActorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLESimulatorAndActorTests.swift; sourceTree = "<group>"; };
+		P10000010000000000000001 /* ApexBLE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ApexBLE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P10000020000000000000001 /* ApexBLEWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ApexBLEWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		P10000030000000000000001 /* ApexBLETests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ApexBLETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000170000000000000001 /* ApexBLECore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000030000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000060000000000000001 /* ApexBLECore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000001 /* ApexBLE */,
+				G10000200000000000000001 /* ApexBLEWidgets */,
+				G10000300000000000000001 /* ApexBLETests */,
+				G10000FF0000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000010000000000000001 /* ApexBLE */ = {
+			isa = PBXGroup;
+			children = (
+				G10000020000000000000001 /* App */,
+				G10000030000000000000001 /* Data */,
+				G10000060000000000000001 /* UI */,
+				G10000090000000000000001 /* Features */,
+				G100000F0000000000000001 /* Resources */,
+			);
+			path = ApexBLE;
+			sourceTree = "<group>";
+		};
+		G10000020000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* ApexBLEApp.swift */,
+				B10000020000000000000001 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10000030000000000000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				G10000040000000000000001 /* Models */,
+				G10000050000000000000001 /* Persistence */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		G10000040000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000030000000000000001 /* PeripheralEntity.swift */,
+				B10000040000000000000001 /* CharacteristicValueHistory.swift */,
+				B10000050000000000000001 /* SessionLog.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10000050000000000000001 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				B10000060000000000000001 /* SwiftDataContainer.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		G10000060000000000000001 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				G10000070000000000000001 /* DesignSystem */,
+				G10000080000000000000001 /* Components */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		G10000070000000000000001 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				B10000070000000000000001 /* AvionicsColors.swift */,
+				B10000080000000000000001 /* Typography.swift */,
+				B10000090000000000000001 /* PrecisionGauges.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		G10000080000000000000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B100000A0000000000000001 /* SignalBannerView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G10000090000000000000001 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				G100000A0000000000000001 /* LiveActivity */,
+				G100000B0000000000000001 /* TelemetryMonitor */,
+				G100000C0000000000000001 /* Scanner */,
+				G100000D0000000000000001 /* HexInspector */,
+				G100000E0000000000000001 /* PeripheralDetail */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		G100000A0000000000000001 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				B100000B0000000000000001 /* BLEActivityAttributes.swift */,
+				B100000C0000000000000001 /* LiveActivityManager.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		G100000B0000000000000001 /* TelemetryMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				B100000D0000000000000001 /* RealtimeTelemetryChart.swift */,
+				B100000E0000000000000001 /* TelemetryPipelineViewModel.swift */,
+				B100000F0000000000000001 /* TelemetryDashboardView.swift */,
+			);
+			path = TelemetryMonitor;
+			sourceTree = "<group>";
+		};
+		G100000C0000000000000001 /* Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				B10000100000000000000001 /* ScannerViewModel.swift */,
+				B10000110000000000000001 /* ScannerCockpitView.swift */,
+			);
+			path = Scanner;
+			sourceTree = "<group>";
+		};
+		G100000D0000000000000001 /* HexInspector */ = {
+			isa = PBXGroup;
+			children = (
+				B10000120000000000000001 /* HexStreamViewModel.swift */,
+				B10000130000000000000001 /* HexStreamView.swift */,
+			);
+			path = HexInspector;
+			sourceTree = "<group>";
+		};
+		G100000E0000000000000001 /* PeripheralDetail */ = {
+			isa = PBXGroup;
+			children = (
+				B10000140000000000000001 /* CharacteristicRowView.swift */,
+				B10000150000000000000001 /* GATTTreeView.swift */,
+			);
+			path = PeripheralDetail;
+			sourceTree = "<group>";
+		};
+		G100000F0000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10000160000000000000001 /* Assets.xcassets */,
+				B10000170000000000000001 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G10000200000000000000001 /* ApexBLEWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				B20000010000000000000001 /* BLELiveActivityWidget.swift */,
+				B20000020000000000000001 /* Info.plist */,
+			);
+			path = ApexBLEWidgets;
+			sourceTree = "<group>";
+		};
+		G10000300000000000000001 /* ApexBLETests */ = {
+			isa = PBXGroup;
+			children = (
+				B30000010000000000000001 /* BinaryByteReaderTests.swift */,
+				B30000020000000000000001 /* CRC16Tests.swift */,
+				B30000030000000000000001 /* CircularBufferTests.swift */,
+				B30000040000000000000001 /* TelemetryPacketAndPCAPTests.swift */,
+				B30000050000000000000001 /* BLESimulatorAndActorTests.swift */,
+			);
+			path = ApexBLETests;
+			sourceTree = "<group>";
+		};
+		G10000FF0000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P10000010000000000000001 /* ApexBLE.app */,
+				P10000020000000000000001 /* ApexBLEWidgets.appex */,
+				P10000030000000000000001 /* ApexBLETests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000010000000000000001 /* ApexBLE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000020000000000000001 /* Build configuration list for PBXNativeTarget "ApexBLE" */;
+			buildPhases = (
+				S10000010000000000000001 /* Sources */,
+				F10000010000000000000001 /* Frameworks */,
+				R10000010000000000000001 /* Resources */,
+				CP0000010000000000000001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD0000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = ApexBLE;
+			packageProductDependencies = (
+				E10000010000000000000001 /* ApexBLECore */,
+			);
+			productName = ApexBLE;
+			productReference = P10000010000000000000001 /* ApexBLE.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T10000020000000000000001 /* ApexBLEWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000030000000000000001 /* Build configuration list for PBXNativeTarget "ApexBLEWidgets" */;
+			buildPhases = (
+				S10000020000000000000001 /* Sources */,
+				F10000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ApexBLEWidgets;
+			productName = ApexBLEWidgets;
+			productReference = P10000020000000000000001 /* ApexBLEWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		T10000030000000000000001 /* ApexBLETests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000040000000000000001 /* Build configuration list for PBXNativeTarget "ApexBLETests" */;
+			buildPhases = (
+				S10000030000000000000001 /* Sources */,
+				F10000030000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD0000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = ApexBLETests;
+			packageProductDependencies = (
+				E10000020000000000000001 /* ApexBLECore */,
+			);
+			productName = ApexBLETests;
+			productReference = P10000030000000000000001 /* ApexBLETests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = L10000010000000000000001 /* Build configuration list for PBXProject "ApexBLE" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000000000000000000001;
+			packageReferences = (
+				K10000010000000000000001 /* XCLocalSwiftPackageReference "." */,
+			);
+			productRefGroup = G10000FF0000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000010000000000000001 /* ApexBLE */,
+				T10000020000000000000001 /* ApexBLEWidgets */,
+				T10000030000000000000001 /* ApexBLETests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000160000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* ApexBLEApp.swift in Sources */,
+				A10000020000000000000001 /* AppState.swift in Sources */,
+				A10000030000000000000001 /* PeripheralEntity.swift in Sources */,
+				A10000040000000000000001 /* CharacteristicValueHistory.swift in Sources */,
+				A10000050000000000000001 /* SessionLog.swift in Sources */,
+				A10000060000000000000001 /* SwiftDataContainer.swift in Sources */,
+				A10000070000000000000001 /* AvionicsColors.swift in Sources */,
+				A10000080000000000000001 /* Typography.swift in Sources */,
+				A10000090000000000000001 /* PrecisionGauges.swift in Sources */,
+				A100000A0000000000000001 /* SignalBannerView.swift in Sources */,
+				A100000B0000000000000001 /* BLEActivityAttributes.swift in Sources */,
+				A100000C0000000000000001 /* LiveActivityManager.swift in Sources */,
+				A100000D0000000000000001 /* RealtimeTelemetryChart.swift in Sources */,
+				A100000E0000000000000001 /* TelemetryPipelineViewModel.swift in Sources */,
+				A100000F0000000000000001 /* TelemetryDashboardView.swift in Sources */,
+				A10000100000000000000001 /* ScannerViewModel.swift in Sources */,
+				A10000110000000000000001 /* ScannerCockpitView.swift in Sources */,
+				A10000120000000000000001 /* HexStreamViewModel.swift in Sources */,
+				A10000130000000000000001 /* HexStreamView.swift in Sources */,
+				A10000140000000000000001 /* CharacteristicRowView.swift in Sources */,
+				A10000150000000000000001 /* GATTTreeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000001 /* BLELiveActivityWidget.swift in Sources */,
+				A20000020000000000000001 /* BLEActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000030000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000010000000000000001 /* BinaryByteReaderTests.swift in Sources */,
+				A30000020000000000000001 /* CRC16Tests.swift in Sources */,
+				A30000030000000000000001 /* CircularBufferTests.swift in Sources */,
+				A30000040000000000000001 /* TelemetryPacketAndPCAPTests.swift in Sources */,
+				A30000050000000000000001 /* BLESimulatorAndActorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD0000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10000020000000000000001 /* ApexBLEWidgets */;
+			targetProxy = C10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		TD0000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10000010000000000000001 /* ApexBLE */;
+			targetProxy = C10000020000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC1000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BC1000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		BC2000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ApexBLE/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apexble.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC2000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ApexBLE/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apexble.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BC3000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ApexBLEWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apexble.app.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC3000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ApexBLEWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apexble.app.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BC4000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apexble.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ApexBLE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ApexBLE";
+			};
+			name = Debug;
+		};
+		BC4000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.4.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.apexble.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ApexBLE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ApexBLE";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L10000010000000000000001 /* Build configuration list for PBXProject "ApexBLE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC1000010000000000000001 /* Debug */,
+				BC1000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L10000020000000000000001 /* Build configuration list for PBXNativeTarget "ApexBLE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC2000010000000000000001 /* Debug */,
+				BC2000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L10000030000000000000001 /* Build configuration list for PBXNativeTarget "ApexBLEWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC3000010000000000000001 /* Debug */,
+				BC3000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L10000040000000000000001 /* Build configuration list for PBXNativeTarget "ApexBLETests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC4000010000000000000001 /* Debug */,
+				BC4000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		K10000010000000000000001 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E10000010000000000000001 /* ApexBLECore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = K10000010000000000000001 /* XCLocalSwiftPackageReference "." */;
+			productName = ApexBLECore;
+		};
+		E10000020000000000000001 /* ApexBLECore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = K10000010000000000000001 /* XCLocalSwiftPackageReference "." */;
+			productName = ApexBLECore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D10000010000000000000001 /* Project object */;
+}

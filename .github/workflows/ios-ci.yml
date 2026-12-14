@@ -1,0 +1,47 @@
+name: ApexBLE iOS CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  swiftpm-core-tests:
+    name: ApexBLECore Swift 6 Unit Tests
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run ApexBLECore tests (Swift 6 Strict Concurrency)
+        run: swift test --parallel
+
+  ios-app-build:
+    name: Build ApexBLE App & Live Activity Widget Extension
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+      - name: Build ApexBLE & ApexBLEWidgets for iOS Simulator
+        run: |
+          xcodebuild clean build \
+            -project ApexBLE.xcodeproj \
+            -scheme ApexBLE \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
+      - name: Run ApexBLE Unit Test Bundle on iOS Simulator
+        run: |
+          SIM_ID=$(xcrun simctl list devices available 'iPhone' -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k,v in sorted(d.items(), reverse=True) if 'iOS' in k for x in v if x.get('isAvailable')))")
+          xcodebuild test \
+            -project ApexBLE.xcodeproj \
+            -scheme ApexBLE \
+            -destination "platform=iOS Simulator,id=${SIM_ID}" \
+            -resultBundlePath TestResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO
+      - name: SwiftLint
+        run: |
+          if command -v swiftlint >/dev/null 2>&1; then
+            swiftlint lint --strict
+          else
+            brew install swiftlint && swiftlint lint --strict
+          fi
